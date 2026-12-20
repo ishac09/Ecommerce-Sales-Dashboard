@@ -1,0 +1,142 @@
+{
+  "dataset": {
+    "name": "UCI Online Retail",
+    "source": "UCI Machine Learning Repository (dataset 352)",
+    "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "license": "CC BY 4.0",
+    "raw_rows": 541909,
+    "clean_sales_rows": 522537,
+    "currency": "GBP"
+  },
+  "kpi": {
+    "date_min": "2010-12-01",
+    "date_max": "2011-12-09",
+    "total_revenue_gbp": 10247219.32,
+    "total_orders": 19773,
+    "total_line_items": 522537,
+    "units_sold": 5561384,
+    "unique_customers_known": 4334,
+    "unique_products": 3907,
+    "countries": 38,
+    "avg_order_value_gbp": 518.24,
+    "median_order_value_gbp": 302.2,
+    "items_per_order": 281.26,
+    "lines_per_order": 26.43,
+    "repeat_customer_rate_pct": 65.27,
+    "avg_orders_per_customer": 4.25,
+    "cancelled_invoices": 3836,
+    "cancellation_rate_pct": 16.25,
+    "returned_value_gbp": 893979.73,
+    "returned_value_share_pct": 8.72,
+    "revenue_missing_customer_pct": 14.74,
+    "uk_revenue_share_pct": 85.14
+  },
+  "pareto": {
+    "top_5pct_customers_revenue_share": 50.37,
+    "top_5pct_products_revenue_share": 46.24,
+    "top_10pct_customers_revenue_share": 61.37,
+    "top_10pct_products_revenue_share": 62.36,
+    "top_20pct_customers_revenue_share": 74.58,
+    "top_20pct_products_revenue_share": 79.2,
+    "pct_customers_for_80pct_revenue": 26.12,
+    "pct_products_for_80pct_revenue": 20.69
+  },
+  "rfm_segments": [
+    {
+      "segment": "Champions",
+      "customers": 1117,
+      "revenue": 5764627.92,
+      "avg_recency_days": 12.94,
+      "avg_frequency": 10.0,
+      "avg_monetary": 5160.81,
+      "customer_share_pct": 25.77,
+      "revenue_share_pct": 65.98
+    },
+    {
+      "segment": "Loyal Customers",
+      "customers": 617,
+      "revenue": 1280373.46,
+      "avg_recency_days": 88.59,
+      "avg_frequency": 5.3,
+      "avg_monetary": 2075.16,
+      "customer_share_pct": 14.24,
+      "revenue_share_pct": 14.65
+    },
+    {
+      "segment": "Potential Loyalists",
+      "customers": 482,
+      "revenue": 490916.02,
+      "avg_recency_days": 16.82,
+      "avg_frequency": 2.0,
+      "avg_monetary": 1018.5,
+      "customer_share_pct": 11.12,
+      "revenue_share_pct": 5.62
+    },
+    {
+      "segment": "At Risk",
+      "customers": 372,
+      "revenue": 324076.57,
+      "avg_recency_days": 162.34,
+      "avg_frequency": 2.28,
+      "avg_monetary": 871.17,
+      "customer_share_pct": 8.58,
+      "revenue_share_pct": 3.71
+    },
+    {
+      "segment": "Needs Attention",
+      "customers": 533,
+      "revenue": 319191.68,
+      "avg_recency_days": 52.21,
+      "avg_frequency": 1.55,
+      "avg_monetary": 598.86,
+      "customer_share_pct": 12.3,
+      "revenue_share_pct": 3.65
+    },
+    {
+      "segment": "Hibernating",
+      "customers": 716,
+      "revenue": 311179.7,
+      "avg_recency_days": 185.96,
+      "avg_frequency": 1.15,
+      "avg_monetary": 434.61,
+      "customer_share_pct": 16.52,
+      "revenue_share_pct": 3.56
+    },
+    {
+      "segment": "Lost",
+      "customers": 362,
+      "revenue": 204710.21,
+      "avg_recency_days": 278.39,
+      "avg_frequency": 1.0,
+      "avg_monetary": 565.5,
+      "customer_share_pct": 8.35,
+      "revenue_share_pct": 2.34
+    },
+    {
+      "segment": "New Customers",
+      "customers": 135,
+      "revenue": 42152.08,
+      "avg_recency_days": 17.9,
+      "avg_frequency": 1.0,
+      "avg_monetary": 312.24,
+      "customer_share_pct": 3.11,
+      "revenue_share_pct": 0.48
+    }
+  ],
+  "sql_crosscheck": {
+    "revenue_pandas": 10247219.32,
+    "revenue_sql": 10247219.32,
+    "orders_pandas": 19773,
+    "orders_sql": 19773
+  },
+  "top_product": {
+    "StockCode": "22423",
+    "Description": "Regency Cakestand 3 Tier",
+    "revenue": 174156.54
+  },
+  "peak_month_excl_partial": {
+    "month": "2011-11",
+    "revenue": 1452115.98,
+    "orders": 2751
+  }
+}

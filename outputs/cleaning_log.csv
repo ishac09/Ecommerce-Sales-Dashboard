@@ -1,0 +1,6 @@
+step,rows_before,rows_removed,rows_after,note
+Remove exact duplicate rows,541909,5268,536641,Same invoice/line repeated verbatim
+Separate cancellations (InvoiceNo starts with 'C'),536641,9251,527390,"Kept aside for return-rate analysis, excluded from sales KPIs"
+Remove non-positive quantity lines,527390,1336,526054,"Stock adjustments/write-offs (mostly zero-price), not sales"
+Remove zero/negative unit-price lines,526054,1176,524878,Free/manual lines with no revenue value
+Remove non-product stock codes,524878,2341,522537,"Postage (POST/DOT/C2), manual (M), discounts, bank charges, gift vouchers"
